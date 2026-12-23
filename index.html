@@ -63,6 +63,8 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
 #views button { background: rgba(29,33,40,.9); border: 1px solid var(--line); border-radius: 5px; padding: 4px 9px; }
 #views button:hover { border-color: var(--accent2); }
 #views button.on { border-color: var(--accent2); color: var(--accent2); }
+#views a { background: rgba(29,33,40,.9); border: 1px solid var(--accent); color: var(--accent); border-radius: 5px; padding: 4px 9px; text-decoration: none; }
+#views a:hover { background: #10301f; }
 
 /* Panel */
 #panel { position: fixed; right: 0; top: 0; bottom: 26px; width: 320px; background: var(--panel); border-left: 1px solid var(--line);
@@ -203,6 +205,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--accent2); o
   <button data-view="iso" title="Vue 3D (4)">3D</button>
   <button id="btnOrtho" title="Bascule perspective / orthographique (O)">Persp.</button>
   <button id="btnFit" title="Recadrer sur le nuage (F)">⤢</button>
+  <a href="visite/" target="_blank" rel="noopener" title="Visite virtuelle 360° (photos)">Visite 360° ↗</a>
 </div>
 
 <!-- Panneau latéral -->
